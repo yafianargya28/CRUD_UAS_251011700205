@@ -193,10 +193,7 @@
                     Kembali ke beranda
                 </a>
             </div>
-            <a>Username: admin</a>
-                <a>Password: admin123</a>
         </div>
-
     </div>
 </body>
 </html>
