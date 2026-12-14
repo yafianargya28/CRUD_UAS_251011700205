@@ -7,7 +7,7 @@
             <div class="row">
                 <div class="col-lg-7">
                     <span class="badge rounded-pill bg-warning text-dark mb-3 px-3 py-2">
-                        <i class="bi bi-stars me-1"></i> Informasi perjalanan kereta api
+                    Informasi perjalanan kereta api
                     </span>
                     <h1 class="mb-3">Rencanakan perjalananmu <span class="text-accent">dengan kereta api indonesia</span></h1>
                     <p class="lead mb-4">
