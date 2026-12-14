@@ -1,0 +1,114 @@
+/* Tema: Jadwal Kereta Api — biru navy + oranye */
+:root {
+    --navy: #0f2a4a;
+    --navy-2: #173e6b;
+    --accent: #f58220;
+    --accent-dark: #d96a0b;
+    --soft: #f4f7fb;
+    --text: #1f2a37;
+    --muted: #6b7a90;
+}
+
+body { font-family: 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif; color: var(--text); background: var(--soft); }
+
+/* ---------- Tombol ---------- */
+.btn-accent { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+.btn-accent:hover, .btn-accent:focus { background: var(--accent-dark); border-color: var(--accent-dark); color: #fff; }
+.btn-navy { background: var(--navy); border-color: var(--navy); color: #fff; font-weight: 600; }
+.btn-navy:hover { background: var(--navy-2); border-color: var(--navy-2); color: #fff; }
+.text-accent { color: var(--accent) !important; }
+.text-navy { color: var(--navy) !important; }
+
+/* ---------- Navbar publik ---------- */
+.site-nav { background: #fff; box-shadow: 0 2px 14px rgba(15, 42, 74, .08); }
+.site-nav .navbar-brand { font-weight: 800; color: var(--navy); letter-spacing: .3px; }
+.site-nav .brand-badge { display: inline-flex; width: 38px; height: 38px; align-items: center; justify-content: center;
+    background: var(--navy); color: #fff; border-radius: 10px; margin-right: 10px; font-size: 20px; }
+.site-nav .nav-link { color: var(--navy); font-weight: 600; padding: .6rem 1rem !important; border-radius: 8px; }
+.site-nav .nav-link:hover, .site-nav .nav-link.active { color: var(--accent) !important; }
+
+/* ---------- Hero ---------- */
+.hero { position: relative; color: #fff; padding: 90px 0 120px; overflow: hidden;
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 60%, #1f5a96 100%); }
+.hero::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 14px;
+    background: repeating-linear-gradient(90deg, var(--accent) 0 40px, transparent 40px 60px); opacity: .9; }
+.hero h1 { font-weight: 800; font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.15; }
+.hero p.lead { color: #d6e4f5; max-width: 560px; }
+.hero .hero-icon { position: absolute; right: 4%; bottom: 10px; font-size: min(36vw, 340px); opacity: .08; line-height: 1; pointer-events: none; }
+.search-card { margin-top: -70px; position: relative; z-index: 5; border: 0; border-radius: 18px; box-shadow: 0 16px 40px rgba(15, 42, 74, .18); }
+
+/* ---------- Statistik ---------- */
+.stat-box { background: #fff; border-radius: 16px; padding: 22px; box-shadow: 0 4px 18px rgba(15, 42, 74, .06); height: 100%; }
+.stat-box .stat-icon { width: 52px; height: 52px; border-radius: 14px; display: inline-flex; align-items: center; justify-content: center;
+    background: #fff1e4; color: var(--accent); font-size: 24px; }
+.stat-box h3 { font-weight: 800; margin: 0; color: var(--navy); }
+
+/* ---------- Kartu jadwal ---------- */
+.section-title { font-weight: 800; color: var(--navy); }
+.section-title::after { content: ''; display: block; width: 56px; height: 4px; background: var(--accent); border-radius: 4px; margin-top: 8px; }
+.train-card { border: 0; border-radius: 18px; overflow: hidden; box-shadow: 0 6px 22px rgba(15, 42, 74, .08); transition: transform .2s, box-shadow .2s; background: #fff; }
+.train-card:hover { transform: translateY(-5px); box-shadow: 0 14px 32px rgba(15, 42, 74, .16); }
+.train-card .thumb { position: relative; height: 190px; overflow: hidden; }
+.train-card .thumb img { width: 100%; height: 100%; object-fit: cover; }
+.train-card .kelas-badge { position: absolute; top: 12px; right: 12px; }
+.route-line { display: flex; align-items: center; gap: 10px; }
+.route-line .dot { width: 11px; height: 11px; border-radius: 50%; border: 3px solid var(--accent); background: #fff; flex: none; }
+.route-line .line { flex: 1; height: 2px; background: repeating-linear-gradient(90deg, #c4cfdd 0 6px, transparent 6px 10px); }
+.route-line .train { color: var(--navy); }
+.time-big { font-size: 1.35rem; font-weight: 800; color: var(--navy); line-height: 1; }
+.price-tag { font-weight: 800; color: var(--accent-dark); }
+
+.kelas-Ekonomi { background: #2e9d57 !important; }
+.kelas-Bisnis { background: #1f78c8 !important; }
+.kelas-Eksekutif { background: #7a3fb3 !important; }
+.kelas-Priority { background: #c0392b !important; }
+
+/* ---------- Fitur ---------- */
+.feature { text-align: center; padding: 26px 18px; background: #fff; border-radius: 16px; height: 100%; box-shadow: 0 4px 18px rgba(15, 42, 74, .05); }
+.feature i { font-size: 34px; color: var(--accent); }
+
+/* ---------- Footer ---------- */
+.site-footer { background: var(--navy); color: #c8d6e8; padding: 28px 0; margin-top: 60px; font-size: .92rem; }
+.site-footer a { color: #fff; text-decoration: none; }
+
+/* ---------- Login ---------- */
+.login-bg { min-height: 100vh; background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 55%, #1f5a96 100%); display: flex; align-items: center; justify-content: center; padding: 20px; }
+.login-card { width: 100%; max-width: 410px; border: 0; border-radius: 20px; box-shadow: 0 24px 60px rgba(0, 0, 0, .3); }
+.login-card .logo { width: 64px; height: 64px; border-radius: 18px; background: var(--navy); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 32px; }
+.form-control:focus, .form-select:focus { border-color: var(--accent); box-shadow: 0 0 0 .2rem rgba(245, 130, 32, .18); }
+
+/* ---------- Admin ---------- */
+.admin-sidebar { width: 255px; background: linear-gradient(180deg, var(--navy), #0a1d35); color: #fff; min-height: 100vh; position: fixed; top: 0; left: 0; padding: 24px 15px; z-index: 1000; }
+.sidebar-brand { text-align: center; padding: 8px 5px 22px; border-bottom: 1px solid rgba(255, 255, 255, .15); margin-bottom: 22px; }
+.sidebar-brand i { font-size: 38px; display: block; margin-bottom: 6px; color: var(--accent); }
+.sidebar-brand h5 { font-weight: 800; margin: 0; letter-spacing: .5px; }
+.sidebar-brand small { color: #9fb6d3; font-size: 11px; letter-spacing: 1px; }
+.sidebar-title { color: #7f98b8; font-size: 11px; font-weight: 700; letter-spacing: 1px; padding: 0 12px; margin-bottom: 10px; }
+.admin-sidebar .nav-link { color: #d3e0f0; padding: 12px 15px; border-radius: 9px; margin-bottom: 6px; display: flex; align-items: center; gap: 12px; font-size: 14px; transition: .2s; }
+.admin-sidebar .nav-link i { font-size: 18px; }
+.admin-sidebar .nav-link:hover, .admin-sidebar .nav-link.active { background: var(--accent); color: #fff; }
+.sidebar-logout { position: absolute; bottom: 24px; left: 15px; right: 15px; }
+.admin-content { margin-left: 255px; padding: 24px 30px; min-height: 100vh; }
+.admin-navbar { background: #fff; padding: 16px 24px; border-radius: 14px; box-shadow: 0 2px 12px rgba(0, 0, 0, .05); display: flex; justify-content: space-between; align-items: center; margin-bottom: 26px; }
+.admin-navbar h5 { font-weight: 800; margin: 0; color: var(--navy); }
+.admin-avatar { width: 38px; height: 38px; background: #e6eef9; color: var(--navy); border-radius: 50%; display: inline-flex; justify-content: center; align-items: center; font-size: 18px; }
+.admin-content .card { border-radius: 14px; border: 0; }
+.stat-card { border-radius: 16px; padding: 20px; color: #fff; height: 100%; }
+.stat-card h2 { font-weight: 800; margin: 0; }
+.bg-grad-navy { background: linear-gradient(135deg, var(--navy), var(--navy-2)); }
+.bg-grad-orange { background: linear-gradient(135deg, var(--accent), #ffa04d); }
+.bg-grad-green { background: linear-gradient(135deg, #1f8a4c, #46b873); }
+.bg-grad-purple { background: linear-gradient(135deg, #6a3fa8, #9a6fd6); }
+table.dataTable thead th { background: #eef3fa; color: var(--navy); }
+.img-thumb { width: 90px; height: 60px; object-fit: cover; border-radius: 8px; box-shadow: 0 2px 6px rgba(0, 0, 0, .12); }
+
+@media (max-width: 768px) {
+    .admin-sidebar { width: 100%; min-height: auto; position: relative; padding: 14px; }
+    .sidebar-brand { padding-bottom: 12px; margin-bottom: 12px; }
+    .admin-sidebar .nav { flex-direction: row; flex-wrap: wrap; }
+    .admin-sidebar .nav-link { padding: 9px 12px; margin-right: 5px; font-size: 13px; }
+    .sidebar-title { display: none; }
+    .sidebar-logout { position: static; margin-top: 10px; }
+    .admin-content { margin-left: 0; padding: 14px; }
+    .hero { padding: 60px 0 100px; }
+}
